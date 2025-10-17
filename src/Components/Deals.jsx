@@ -23,7 +23,6 @@ const offers = [
   },
 ];
 
-// Reusable card component
 function OfferCard({ badge, title, minOrder, btnLabel }) {
   return (
     <div className="bg-white shadow-md rounded-lg p-4 flex flex-col items-center w-80 m-2 h-100">
@@ -46,18 +45,15 @@ export default function Home() {
   return (
     <>
       <div className="flex flex-col items-center bg-gray-50 py-8">
-        <div className="relative w-full relative bottom-7 h-100 mb-8 bg-blue-100">
-          {/* Background image */}
+        <div className="relative w-full  bottom-7 h-100 mb-8 bg-blue-100">
           <img
             src={kfc}
             alt="Background"
             className="absolute inset-0 w-200 h-full object-cover"
           />
 
-          {/* Overlay */}
           <div className="absolute inset-0 bg-opacity-60"></div>
 
-          {/* Text content */}
           <div className="relative z-10 flex flex-col justify-center items-center h-full text-white text-center px-4">
             <h2 className="text-3xl font-bold text-black">
               SAVE MORE AS YOU ORDER

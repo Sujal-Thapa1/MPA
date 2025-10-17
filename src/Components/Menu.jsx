@@ -17,7 +17,6 @@ export default function Menu() {
   return (
     <div>
       <div className="w-400 mx-auto grid grid-cols-12 row-gap-10 py-8 px-6 ">
-        {/* Sidebar Menu */}
         <aside className="col-span-3">
           <h2 className="text-xl font-extrabold mb-6">KFC MENU</h2>
           <ul className="space-y-3 text-gray-700 font-medium text-sm cursor-pointer">
@@ -29,9 +28,7 @@ export default function Menu() {
           </ul>
         </aside>
 
-        {/* Main Content */}
         <main className="col-span-8">
-          {/* Cards - edited: grid instead of flex for no slide */}
           <div className="grid grid-cols-3 gap-8 pb-4 pt-20">
             {[1, 2, 3].map((card) => (
               <div
@@ -39,7 +36,6 @@ export default function Menu() {
                 className="bg-white rounded-lg shadow-md w-80 h-130 "
               >
                 <div className="bg-red-600 rounded-t-lg p-6 h-38 text-white font-bold text-center relative">
-                  {/* Replace with your images or text */}
                   <div className="text-lg">{`Offer ${card}`}</div>
                 </div>
                 <div className="p-4">

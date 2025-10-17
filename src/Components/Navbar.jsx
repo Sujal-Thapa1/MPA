@@ -9,7 +9,6 @@ export default function Navbar() {
       <div className="sticky top-0 z-50">
         <nav className="bg-white-600">
           <div className="max-w-screen-xl mx-auto flex items-center justify-between py-3 px-6">
-            {/* KFC Logo */}
             <div className="flex items-center">
               <img src={kfclogo} alt="KFC Logo" className="h-15 w-auto mr-12" />
               <ul className="hidden md:flex space-x-6 text-black font-semibold text-base">
